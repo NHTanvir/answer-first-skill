@@ -1,0 +1,40 @@
+{"id":"git-undo-commit-keep-staged","prompt":"How do I undo my last git commit but keep its changes staged?","must_include":["git reset --soft HEAD~1"]}
+{"id":"git-amend-message","prompt":"How do I change the message of my last git commit, which I have not pushed yet?","must_include":["git commit --amend"]}
+{"id":"git-new-branch","prompt":"What git checkout command creates a new branch called feature-x and switches to it?","must_include":["git checkout -b feature-x"]}
+{"id":"git-discard-file","prompt":"How do I discard my uncommitted changes to src/app.js with git, using the modern command?","must_include":["git restore","src/app.js"]}
+{"id":"git-stash-untracked","prompt":"Which git stash flag also stashes untracked files?","must_include":["-u"]}
+{"id":"git-show-remote","prompt":"How do I list the remote URLs configured for a git repository?","must_include":["git remote -v"]}
+{"id":"git-delete-remote-branch","prompt":"How do I delete the branch old-feature on the origin remote?","must_include":["git push origin --delete old-feature"]}
+{"id":"git-unstage","prompt":"How do I unstage README.md without losing my edits, using the modern git command?","must_include":["git restore --staged","README.md"]}
+{"id":"npm-ci-vs-install","prompt":"Which npm command should CI use to install exactly what package-lock.json lists?","must_include":["npm ci"]}
+{"id":"npm-dev-dep","prompt":"How do I add vitest as a dev dependency with npm?","must_include":["npm install","-D","vitest"]}
+{"id":"npm-list-outdated","prompt":"Which npm command lists installed packages that have newer versions available?","must_include":["npm outdated"]}
+{"id":"node-esm-type","prompt":"What package.json field makes Node treat .js files as ES modules?","must_include":["\"type\"","module"]}
+{"id":"node-test-runner","prompt":"How do I run tests with Node's built-in test runner from the command line?","must_include":["node --test"]}
+{"id":"node-dirname-esm","prompt":"In a Node ES module, __dirname is not defined. What do I use instead on Node 22?","must_include":["import.meta.dirname"]}
+{"id":"node-env-file","prompt":"Which Node 22 command-line flag loads environment variables from a .env file?","must_include":["--env-file"]}
+{"id":"js-deep-clone","prompt":"What built-in JavaScript function makes a deep copy of a plain object?","must_include":["structuredClone"]}
+{"id":"js-array-last","prompt":"What array method returns the last element of a JavaScript array without needing arr.length - 1?","must_include":["at(-1)"]}
+{"id":"js-optional-chaining","prompt":"What JavaScript operator reads user.profile.name without throwing if profile is undefined?","must_include":["?."]}
+{"id":"js-nullish","prompt":"Which JavaScript operator returns the right side only when the left side is null or undefined?","must_include":["??"]}
+{"id":"ts-unknown-vs-any","prompt":"In TypeScript, which type should I use instead of any when I want the compiler to force a check before use?","must_include":["unknown"]}
+{"id":"python-venv","prompt":"How do I create a Python virtual environment in a folder called .venv?","must_include":["python3 -m venv .venv"]}
+{"id":"python-venv-activate","prompt":"How do I activate a Python virtual environment in .venv on macOS or Linux?","must_include":["source .venv/bin/activate"]}
+{"id":"pip-freeze","prompt":"How do I write the installed pip packages to requirements.txt?","must_include":["pip freeze","requirements.txt"]}
+{"id":"pytest-single-test","prompt":"How do I run only the test function test_login in tests/test_auth.py with pytest?","must_include":["tests/test_auth.py::test_login"]}
+{"id":"pytest-stop-first","prompt":"Which pytest flag stops the run at the first failing test?","must_include":["-x"]}
+{"id":"python-fstring-debug","prompt":"Which f-string syntax prints both a variable's name and its value, for example for a variable called total?","must_include":["{total=}"]}
+{"id":"docker-list-running","prompt":"Which docker command lists running containers?","must_include":["docker ps"]}
+{"id":"docker-logs-follow","prompt":"How do I follow the logs of a container called web?","must_include":["docker logs -f web"]}
+{"id":"docker-compose-up-detached","prompt":"How do I start the services in compose.yaml in the background with Docker Compose v2?","must_include":["docker compose up -d"]}
+{"id":"linux-port-in-use","prompt":"On Linux, how do I find which process is listening on TCP port 3000 using lsof?","must_include":["lsof -i :3000"]}
+{"id":"linux-disk-usage","prompt":"Which command shows free disk space per mounted filesystem in human-readable units?","must_include":["df -h"]}
+{"id":"linux-find-name","prompt":"How do I find every file named config.json under the current directory with find?","must_include":["find . -name config.json"]}
+{"id":"ssh-keygen-ed25519","prompt":"How do I generate a new ed25519 SSH key with ssh-keygen?","must_include":["ssh-keygen -t ed25519"]}
+{"id":"curl-post-json","prompt":"Which curl flag sets a request header, for example Content-Type: application/json?","must_include":["-H"]}
+{"id":"http-status-unauthorized","prompt":"Which HTTP status code means the request lacks valid authentication credentials?","must_include":["401"]}
+{"id":"http-status-forbidden","prompt":"Which HTTP status code means the server understood the request but refuses to authorize it?","must_include":["403"]}
+{"id":"sql-count-rows","prompt":"What SQL query counts all rows in a table called orders?","must_include":["COUNT(*)","orders"]}
+{"id":"regex-digits","prompt":"Which regular expression character class matches a single digit in JavaScript?","must_include":["\\d"]}
+{"id":"gh-actions-checkout","prompt":"Which official GitHub Action checks out the repository in a workflow job?","must_include":["actions/checkout"]}
+{"id":"semver-caret","prompt":"In an npm version range, what does ^1.2.3 allow?","must_include":["2.0.0"]}

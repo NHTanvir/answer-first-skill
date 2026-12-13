@@ -1,0 +1,44 @@
+{
+  "name": "answer-first-skill",
+  "version": "0.1.0",
+  "description": "A 200-word output style that makes any coding agent lead with the answer, plus a linter that checks it did.",
+  "type": "module",
+  "bin": {
+    "answer-first": "bin/answer-first.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "src",
+    "skills",
+    "output-styles",
+    "dist",
+    ".claude-plugin"
+  ],
+  "scripts": {
+    "build": "node bin/answer-first.mjs build",
+    "check": "node bin/answer-first.mjs build --check",
+    "lint:md": "markdownlint-cli2",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "ai-agents",
+    "claude-code",
+    "output-style",
+    "agents-md",
+    "adhd",
+    "answer-first"
+  ],
+  "author": "NHTanvir",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NHTanvir/answer-first-skill.git"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "0.24.2"
+  }
+}
