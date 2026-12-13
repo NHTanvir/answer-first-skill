@@ -1,0 +1,22 @@
+{
+  "claude": {
+    "file": "CLAUDE.md",
+    "dist": "dist/CLAUDE.md",
+    "intro": "Claude Code reads this file at session start."
+  },
+  "agents": {
+    "file": "AGENTS.md",
+    "dist": "dist/AGENTS.md",
+    "intro": "Codex CLI, Cursor, OpenCode and other AGENTS.md readers load this file."
+  },
+  "gemini": {
+    "file": "GEMINI.md",
+    "dist": "dist/GEMINI.md",
+    "intro": "Gemini CLI reads this file at session start."
+  },
+  "copilot": {
+    "file": ".github/copilot-instructions.md",
+    "dist": "dist/copilot-instructions.md",
+    "intro": "GitHub Copilot reads this file for repository-wide instructions."
+  }
+}

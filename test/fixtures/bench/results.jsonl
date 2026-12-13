@@ -1,0 +1,4 @@
+{"model":"m1","arm":"baseline","task_id":"a","reply":"Sure! Use git reset.\n\nHope this helps!"}
+{"model":"m1","arm":"baseline","task_id":"b","reply":"You can run `npm ci` here.\n\nNext: push."}
+{"model":"m1","arm":"answer-first","task_id":"a","reply":"Run this:\n\n```sh\ngit reset --soft HEAD~1\n```\n\nNext: commit again."}
+{"model":"m1","arm":"answer-first","task_id":"b","reply":"Use `npm ci`.\n\nNext: push."}

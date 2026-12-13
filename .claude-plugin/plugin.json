@@ -1,0 +1,14 @@
+{
+  "name": "answer-first-skill",
+  "version": "0.1.0",
+  "description": "Answer-first replies for Claude Code: an output style and a skill under 200 words.",
+  "author": {
+    "name": "NHTanvir",
+    "url": "https://github.com/NHTanvir"
+  },
+  "homepage": "https://github.com/NHTanvir/answer-first-skill",
+  "repository": "https://github.com/NHTanvir/answer-first-skill",
+  "license": "MIT",
+  "keywords": ["output-style", "adhd", "answer-first"],
+  "outputStyles": "./output-styles/"
+}
