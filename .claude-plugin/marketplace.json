@@ -1,0 +1,15 @@
+{
+  "name": "answer-first-skill",
+  "owner": {
+    "name": "NHTanvir",
+    "url": "https://github.com/NHTanvir"
+  },
+  "plugins": [
+    {
+      "name": "answer-first-skill",
+      "source": "./",
+      "description": "Answer-first replies for Claude Code: an output style and a skill under 200 words.",
+      "version": "0.1.0"
+    }
+  ]
+}
